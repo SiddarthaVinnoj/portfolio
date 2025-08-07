@@ -1,0 +1,14 @@
+.sec2{
+    padding: 0px 100px;
+    margin-top: 20px;
+}
+.sec2 button{
+    background-color:black;
+    border-color: black;
+    color: white;
+}
+.sec2 button:hover{
+    background-color: white;
+    border-color: black;
+    color: black;
+}

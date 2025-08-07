@@ -1,0 +1,22 @@
+.box{
+    padding: 0px 100px;
+    border: 2px solid black;
+    margin-left: 100px;
+    margin-top: 50px;
+    border-radius: 5%;
+    box-shadow: 0px 10px 7px grey;
+    transition: all 0.3s ease;
+}
+.head{
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.box-content{
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+.box-container{
+    display: flex;
+    flex-wrap: wrap;
+}
